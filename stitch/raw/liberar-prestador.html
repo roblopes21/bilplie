@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Liberar Prestador</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<!-- Mobile Container (iPhone Pro Max roughly) -->
+<div class="relative w-full max-w-[430px] min-h-screen bg-background-light dark:bg-background-dark flex flex-col shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-primary/10 px-4 py-4 flex items-center justify-between">
+<button class="flex items-center justify-center p-2 hover:bg-slate-200 dark:hover:bg-primary/20 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back_ios</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Liberar Prestador</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto px-5 py-6 space-y-8 pb-40">
+<!-- Identification Section -->
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<h2 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Identificação</h2>
+</div>
+<div class="space-y-4">
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium px-1">Unidade</label>
+<input class="w-full bg-white dark:bg-primary/5 border border-slate-200 dark:border-primary/20 rounded-lg h-14 px-4 text-base focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600" placeholder="Ex: Bloco A - 101" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-sm font-medium px-1">Nome ou Empresa</label>
+<input class="w-full bg-white dark:bg-primary/5 border border-slate-200 dark:border-primary/20 rounded-lg h-14 px-4 text-base focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600" placeholder="Nome completo ou Razão Social" type="text"/>
+</div>
+</div>
+</section>
+<!-- Service Type Section -->
+<section class="space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-xl">construction</span>
+<h2 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Tipo de Serviço</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-primary bg-primary/10 text-primary text-sm font-medium">Elétrica</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-600 dark:text-slate-300 text-sm font-medium hover:bg-slate-100 dark:hover:bg-primary/10 transition-colors">Hidráulica</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-600 dark:text-slate-300 text-sm font-medium hover:bg-slate-100 dark:hover:bg-primary/10 transition-colors">Faxina</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-600 dark:text-slate-300 text-sm font-medium hover:bg-slate-100 dark:hover:bg-primary/10 transition-colors">Mudança</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-600 dark:text-slate-300 text-sm font-medium hover:bg-slate-100 dark:hover:bg-primary/10 transition-colors">Entrega</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-600 dark:text-slate-300 text-sm font-medium hover:bg-slate-100 dark:hover:bg-primary/10 transition-colors">Internet/TV</button>
+</div>
+</section>
+<!-- Security Protocols Section -->
+<section class="space-y-4 bg-white dark:bg-primary/5 rounded-xl p-4 border border-slate-200 dark:border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-medium">Exigir documento</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Solicitar RG/CNH na entrada</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="h-px bg-slate-200 dark:bg-primary/10 w-full"></div>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-medium">Check-in/out</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Monitorar tempo de permanência</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</section>
+</main>
+<!-- Fixed Action Footer -->
+<footer class="fixed bottom-0 w-full max-w-[430px] bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-lg border-t border-slate-200 dark:border-primary/10 p-5 space-y-3 pb-8">
+<button class="w-full py-4 rounded-xl border-2 border-primary text-primary font-bold text-base hover:bg-primary/5 transition-colors">
+                Solicitar autorização
+            </button>
+<button class="w-full py-4 rounded-xl bg-primary text-white font-bold text-lg shadow-lg shadow-primary/20 hover:bg-primary/90 transition-transform active:scale-95">
+                Liberar agora
+            </button>
+<button class="w-full py-2 text-red-500 dark:text-red-400 font-medium text-sm hover:underline">
+                Registrar exceção
+            </button>
+</footer>
+<!-- iOS Bottom Navigation Bar (Modified from list) -->
+<div class="fixed bottom-0 w-full max-w-[430px] hidden"> <!-- Hidden for now as requested buttons are more important, but kept structure -->
+<div class="flex gap-2 border-t border-[#282f39] bg-[#1c2027] px-4 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Início</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-white" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">door_open</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Portaria</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Encomendas</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Perfil</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

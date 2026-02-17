@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Festas e Eventos - Portaria</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                        "card-dark": "#1c242f",
+                        "border-dark": "#2d3846",
+                        "text-muted": "#9da8b9",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-white min-h-screen flex flex-col">
+<!-- Status Bar Spacer (iOS Style) -->
+<div class="h-12 w-full bg-background-dark/80 ios-blur sticky top-0 z-50 flex items-center justify-between px-6">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<!-- Header -->
+<header class="bg-background-dark/80 ios-blur sticky top-12 z-40 px-4 py-2 flex items-center justify-between border-b border-border-dark">
+<div class="flex items-center gap-2">
+<button class="p-2 -ml-2 hover:bg-white/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">chevron_left</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">Festas e Eventos</h1>
+</div>
+<button class="p-2 hover:bg-white/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Segmented Control Filter -->
+<div class="p-4">
+<div class="flex p-1 bg-card-dark rounded-xl border border-border-dark">
+<button class="flex-1 py-2 text-sm font-semibold rounded-lg bg-primary shadow-lg">Hoje</button>
+<button class="flex-1 py-2 text-sm font-medium text-text-muted hover:text-white transition-colors">Próximos</button>
+<button class="flex-1 py-2 text-sm font-medium text-text-muted hover:text-white transition-colors">Todos</button>
+</div>
+</div>
+<!-- Section Title -->
+<div class="px-4 py-2 flex items-center justify-between">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-muted">Eventos Ativos</h2>
+<span class="text-xs font-medium px-2 py-0.5 bg-primary/20 text-primary rounded-full border border-primary/30">2 Eventos</span>
+</div>
+<!-- Event Cards Grid -->
+<div class="px-4 space-y-4 mt-2">
+<!-- Card 1 -->
+<div class="bg-card-dark rounded-xl border border-border-dark overflow-hidden shadow-sm">
+<div class="relative h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Ambient decoration for a birthday party celebration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMKcj-msHPDNRdMfyezqsHUw0t8i_u7RTkrsrD69HCu3c7gq-BICuWsyqymz5KDaxZSgNaR5ysswkh5r-Xrdy1wWEJWJUXjW1MMDmcsfQ5U64Pf8jPNEO2om5ShVplb-wttNn4cB5r_ZFPT5tiLZzVtBQli1EzuQBCgRGtOUykOON7iaU7IRDSn81kKBA_teisIP6ZVvjd2AimliwTDFDLap8fbFu1BwnHkzK6BcKnOQB_bf7srXmpLGduNknJlYkQH8YPRO8_Dus"/>
+<div class="absolute top-3 right-3 bg-green-500 text-white text-[10px] font-bold px-2 py-1 rounded shadow-lg uppercase tracking-tight">
+                        Ativo
+                    </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-lg font-bold text-white leading-tight">Aniversário - Salão A</h3>
+<p class="text-primary text-sm font-medium">Unidade 104B • Família Silva</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 my-4">
+<div class="flex items-center gap-2 text-text-muted">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-xs font-medium">Hoje, 18:00</span>
+</div>
+<div class="flex items-center gap-2 text-text-muted">
+<span class="material-symbols-outlined text-sm">group</span>
+<span class="text-xs font-medium">12/30 Convidados</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="space-y-1.5 mb-5">
+<div class="flex justify-between text-[10px] font-bold text-text-muted uppercase">
+<span>Check-in</span>
+<span>40%</span>
+</div>
+<div class="h-1.5 w-full bg-border-dark rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[40%]"></div>
+</div>
+</div>
+<button class="w-full py-3 bg-primary hover:bg-blue-600 text-white font-bold rounded-lg transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-xl">list_alt</span>
+                        Abrir lista de convidados
+                    </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-card-dark rounded-xl border border-border-dark overflow-hidden shadow-sm">
+<div class="relative h-40 w-full overflow-hidden opacity-90">
+<img class="w-full h-full object-cover" data-alt="Elegant corporate event setting with tables and lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcEVjqQ6Ajr92T4S8xiz16QzNOBa8E8VgfUAQ5pA7vsj1Z78l_Zk83GEjSV5QJN_FR1Mw-QZN23mCA-cb6MSQYO8AmVh7eKlsFYCWasjJEtu_IbLIj-qdwtczNsglAs2unKdY14fmnVrFCQpb9uiNjWFMi7eUbfqHi_iKS_nbrN6MUlPPjvBWrOfntudawgF-64fTB9z47g98SRZSzQJ_9m9iMXdOvzKD-1s_2vb1hLcg5_1WHSsrLJi3l39XbrwdLTyWj_wrFiPM"/>
+<div class="absolute top-3 right-3 bg-green-500 text-white text-[10px] font-bold px-2 py-1 rounded shadow-lg uppercase tracking-tight">
+                        Ativo
+                    </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-lg font-bold text-white leading-tight">Reunião de Condomínio</h3>
+<p class="text-primary text-sm font-medium">Auditório Principal</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 my-4">
+<div class="flex items-center gap-2 text-text-muted">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-xs font-medium">Hoje, 20:30</span>
+</div>
+<div class="flex items-center gap-2 text-text-muted">
+<span class="material-symbols-outlined text-sm">group</span>
+<span class="text-xs font-medium">45/100 Convidados</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="space-y-1.5 mb-5">
+<div class="flex justify-between text-[10px] font-bold text-text-muted uppercase">
+<span>Check-in</span>
+<span>45%</span>
+</div>
+<div class="h-1.5 w-full bg-border-dark rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[45%]"></div>
+</div>
+</div>
+<button class="w-full py-3 bg-primary/20 hover:bg-primary/30 text-primary font-bold rounded-lg transition-all active:scale-[0.98] flex items-center justify-center gap-2 border border-primary/30">
+<span class="material-symbols-outlined text-xl">list_alt</span>
+                        Abrir lista de convidados
+                    </button>
+</div>
+</div>
+</div>
+<!-- Upcoming Section (Subtle peek) -->
+<div class="px-4 py-6">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-muted mb-4">Amanhã</h2>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-4">
+<div class="min-w-[280px] bg-card-dark p-4 rounded-xl border border-border-dark flex items-center gap-4">
+<div class="h-12 w-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">celebration</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Churrasco - Área 2</h4>
+<p class="text-xs text-text-muted">Unid 302C • 11:00</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<nav class="fixed bottom-0 left-0 right-0 bg-background-dark/80 ios-blur border-t border-border-dark px-2 pb-6 pt-2 z-50">
+<div class="flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-medium text-text-muted group-hover:text-primary">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors">package_2</span>
+<span class="text-[10px] font-medium text-text-muted group-hover:text-primary">Entregas</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="p-1.5 bg-primary rounded-lg text-white mb-0.5">
+<span class="material-symbols-outlined text-[24px] block">calendar_today</span>
+</div>
+<span class="text-[10px] font-bold text-white">Eventos</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors">security</span>
+<span class="text-[10px] font-medium text-text-muted group-hover:text-primary">Segurança</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors">person</span>
+<span class="text-[10px] font-medium text-text-muted group-hover:text-primary">Perfil</span>
+</a>
+</div>
+</nav>
+</body></html>

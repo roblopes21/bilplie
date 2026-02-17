@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lista de Convidados - Tablet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #282f39;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-white overflow-hidden h-screen font-display">
+<div class="flex h-full w-full">
+<!-- Persistent Navigation Drawer (Slim Version for Tablet) -->
+<aside class="w-20 lg:w-64 flex-shrink-0 bg-[#111418] border-r border-[#282f39] flex flex-col h-full">
+<div class="p-6">
+<div class="flex items-center gap-3">
+<div class="bg-primary size-10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white">apartment</span>
+</div>
+<span class="hidden lg:block text-xl font-bold tracking-tight">Solar Admin</span>
+</div>
+</div>
+<nav class="flex-1 px-3 space-y-2">
+<a data-nav="hub-acessos" class="flex items-center gap-4 px-4 py-4 rounded-xl text-[#9da8b9] hover:bg-[#282f39] transition-colors" href="#">
+<span class="material-symbols-outlined">door_open</span>
+<span class="hidden lg:block font-medium">Acesso</span>
+</a>
+<a data-nav="lista-encomendas" class="flex items-center gap-4 px-4 py-4 rounded-xl text-[#9da8b9] hover:bg-[#282f39] transition-colors" href="#">
+<span class="material-symbols-outlined">package</span>
+<span class="hidden lg:block font-medium">Encomendas</span>
+</a>
+<a data-nav="lista-convidados" class="flex items-center gap-4 px-4 py-4 rounded-xl bg-primary/10 text-primary" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="hidden lg:block font-medium">Convidados</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-4 rounded-xl text-[#9da8b9] hover:bg-[#282f39] transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="hidden lg:block font-medium">Configurações</span>
+</a>
+</nav>
+<div class="p-4 mt-auto">
+<div class="bg-[#282f39] rounded-xl p-3 flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JD</div>
+<div class="hidden lg:block overflow-hidden">
+<p class="text-sm font-bold truncate">João Operador</p>
+<p class="text-xs text-[#9da8b9] truncate">Portaria Norte</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area: Split 1/3 and 2/3 -->
+<main class="flex-1 flex overflow-hidden">
+<!-- Left Column (1/3): Event Details -->
+<section class="w-1/3 min-w-[320px] bg-[#111418]/50 p-6 flex flex-col gap-6 overflow-y-auto custom-scrollbar">
+<div>
+<h2 class="text-2xl font-bold mb-6">Evento Ativo</h2>
+<!-- Event Card -->
+<div class="bg-[#1c2027] rounded-2xl p-5 shadow-xl border border-[#282f39]">
+<div class="w-full aspect-video rounded-xl mb-4 bg-center bg-cover bg-no-repeat" data-alt="Interior of a modern party hall with decorations" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBicGYkqOnJborUnYuUjn1-pkvM5goalg-eZ4Nice8DK1KrSxInAC6Z6vGxGMurlem_UYiZF-K8tA5YlasrnUPDAPu2k6T334n84KqSGBcHHEOII7g6jT7zOf36hxnbZvbwZEaMZl0xYtgELv97Z_rQ-Q6gdcMgIfPPjSqTDgul4vRhjd3H1Lsi2TvLj7YI4mXG7Nt7TX5mKdDMCp9yUpT9GCzMiW7ZDooKvPGtyy0ewikLo14GV6D8YbCWCy88rb0zuC1NweiXgN8');">
+</div>
+<div class="space-y-1">
+<span class="text-xs font-bold uppercase tracking-wider text-primary">Churrasqueira A</span>
+<h3 class="text-xl font-bold">Aniversário - Apto 402</h3>
+<p class="text-[#9da8b9] text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">person</span>
+                                Responsável: João Paulo Silva
+                            </p>
+</div>
+<div class="mt-6 pt-6 border-t border-[#282f39] space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-[#9da8b9] text-sm">Regra principal:</span>
+<span class="bg-red-500/10 text-red-500 text-xs font-bold px-2 py-1 rounded">Som até 22h</span>
+</div>
+<button class="w-full py-3 rounded-xl bg-[#282f39] hover:bg-[#323a46] transition-colors flex items-center justify-center gap-2 font-medium">
+<span class="material-symbols-outlined">info</span>
+                                Ver Todas as Regras
+                            </button>
+</div>
+</div>
+</div>
+<!-- Statistics -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-primary/10 border border-primary/20 p-5 rounded-2xl">
+<p class="text-primary text-sm font-medium">Entraram</p>
+<p class="text-3xl font-bold mt-1">12</p>
+</div>
+<div class="bg-[#282f39] p-5 rounded-2xl">
+<p class="text-[#9da8b9] text-sm font-medium">Total Lista</p>
+<p class="text-3xl font-bold mt-1">45</p>
+</div>
+</div>
+<!-- Access Status Bar -->
+<div class="bg-[#1c2027] p-4 rounded-2xl border border-[#282f39]">
+<div class="flex justify-between text-sm mb-2">
+<span class="text-[#9da8b9]">Progresso da Lista</span>
+<span class="font-bold">26%</span>
+</div>
+<div class="w-full bg-[#282f39] h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[26%] rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Right Column (2/3): Guest List -->
+<section class="flex-1 flex flex-col bg-background-dark">
+<!-- Top Header: Search and Filter -->
+<div class="p-6 border-b border-[#282f39]">
+<div class="flex flex-col lg:flex-row gap-4">
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#9da8b9]">search</span>
+<input class="w-full bg-[#1c2027] border-none rounded-xl py-4 pl-12 pr-4 focus:ring-2 focus:ring-primary text-lg placeholder:text-[#9da8b9]" placeholder="Buscar convidado por nome ou documento..." type="text"/>
+</div>
+<div class="flex gap-2">
+<button class="bg-primary px-6 rounded-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">filter_list</span>
+                                Todos
+                            </button>
+<button class="bg-[#282f39] px-6 rounded-xl font-medium text-[#9da8b9] hover:text-white transition-colors">
+                                Pendentes
+                            </button>
+</div>
+</div>
+</div>
+<!-- Guest List Area -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-6 space-y-4">
+<!-- Guest Row 1: Expected -->
+<div class="bg-[#1c2027] hover:bg-[#232932] transition-colors p-6 rounded-2xl border border-[#282f39] flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="size-14 rounded-full bg-gradient-to-br from-primary to-[#0e4da6] flex items-center justify-center font-bold text-xl">
+                                AM
+                            </div>
+<div>
+<h4 class="text-xl font-bold">Ana Maria Mendonça</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-[#9da8b9]">
+<span class="material-symbols-outlined text-sm">qr_code</span>
+                                        Pré-autorizado
+                                    </span>
+<span class="bg-yellow-500/10 text-yellow-500 text-[10px] font-bold uppercase tracking-tighter px-2 py-0.5 rounded">Aguardando</span>
+</div>
+</div>
+</div>
+<button type="button" data-nav="dashboard" class="h-16 px-10 bg-primary hover:bg-primary/90 rounded-xl font-bold text-lg flex items-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">login</span>
+                            ENTROU
+                        </button>
+</div>
+<!-- Guest Row 2: Expected -->
+<div class="bg-[#1c2027] hover:bg-[#232932] transition-colors p-6 rounded-2xl border border-[#282f39] flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="size-14 rounded-full bg-[#282f39] flex items-center justify-center font-bold text-xl text-[#9da8b9]">
+                                RC
+                            </div>
+<div>
+<h4 class="text-xl font-bold">Ricardo Camargo</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-[#9da8b9]">
+<span class="material-symbols-outlined text-sm">assignment_ind</span>
+                                        Lista Manual
+                                    </span>
+<span class="bg-yellow-500/10 text-yellow-500 text-[10px] font-bold uppercase tracking-tighter px-2 py-0.5 rounded">Aguardando</span>
+</div>
+</div>
+</div>
+<button type="button" data-nav="dashboard" class="h-16 px-10 bg-primary hover:bg-primary/90 rounded-xl font-bold text-lg flex items-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">login</span>
+                            ENTROU
+                        </button>
+</div>
+<!-- Guest Row 3: Already Entered -->
+<div class="bg-[#1c2027]/50 p-6 rounded-2xl border border-[#282f39]/50 flex items-center justify-between opacity-60">
+<div class="flex items-center gap-5">
+<div class="size-14 rounded-full bg-green-500/20 text-green-500 flex items-center justify-center font-bold text-xl">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">Beatriz Oliveira</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-[#9da8b9]">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                                        Entrou às 18:45
+                                    </span>
+<span class="bg-green-500/10 text-green-500 text-[10px] font-bold uppercase tracking-tighter px-2 py-0.5 rounded">No Local</span>
+</div>
+</div>
+</div>
+<div class="text-[#9da8b9] font-medium italic">
+                            Acesso registrado
+                        </div>
+</div>
+<!-- Guest Row 4: Expected -->
+<div class="bg-[#1c2027] hover:bg-[#232932] transition-colors p-6 rounded-2xl border border-[#282f39] flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="size-14 rounded-full bg-[#282f39] flex items-center justify-center font-bold text-xl text-[#9da8b9]">
+                                FS
+                            </div>
+<div>
+<h4 class="text-xl font-bold">Fernando Soares</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-[#9da8b9]">
+<span class="material-symbols-outlined text-sm">qr_code</span>
+                                        Pré-autorizado
+                                    </span>
+<span class="bg-yellow-500/10 text-yellow-500 text-[10px] font-bold uppercase tracking-tighter px-2 py-0.5 rounded">Aguardando</span>
+</div>
+</div>
+</div>
+<button type="button" data-nav="dashboard" class="h-16 px-10 bg-primary hover:bg-primary/90 rounded-xl font-bold text-lg flex items-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">login</span>
+                            ENTROU
+                        </button>
+</div>
+<!-- Guest Row 5: Expected -->
+<div class="bg-[#1c2027] hover:bg-[#232932] transition-colors p-6 rounded-2xl border border-[#282f39] flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="size-14 rounded-full bg-[#282f39] flex items-center justify-center font-bold text-xl text-[#9da8b9]">
+                                LV
+                            </div>
+<div>
+<h4 class="text-xl font-bold">Lúcia Vilela</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-[#9da8b9]">
+<span class="material-symbols-outlined text-sm">assignment_ind</span>
+                                        Lista Manual
+                                    </span>
+<span class="bg-yellow-500/10 text-yellow-500 text-[10px] font-bold uppercase tracking-tighter px-2 py-0.5 rounded">Aguardando</span>
+</div>
+</div>
+</div>
+<button type="button" data-nav="dashboard" class="h-16 px-10 bg-primary hover:bg-primary/90 rounded-xl font-bold text-lg flex items-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">login</span>
+                            ENTROU
+                        </button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script src="/stitch/nav.js"></script>
+</body></html>

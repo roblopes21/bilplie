@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalhes do Protocolo (Timeline)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .timeline-line {
+            width: 2px;
+            background: rgba(19, 109, 236, 0.2);
+        }
+        .timeline-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #136dec;
+            z-index: 10;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-4">
+<div class="flex items-center justify-between mb-4">
+<button type="button" data-nav="lista-encomendas" class="p-2 -ml-2 text-slate-400 hover:text-white">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="text-lg font-bold">Protocolo #8829</h1>
+<span class="text-xs text-primary font-medium tracking-wide uppercase">Detalhes da Ocorrência</span>
+</div>
+<button class="text-primary font-semibold text-sm">Editar</button>
+</div>
+<div class="flex items-center justify-between gap-3 bg-primary/5 p-3 rounded-xl border border-primary/10">
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-500 uppercase font-bold tracking-tighter">Status Atual</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="size-2 rounded-full bg-amber-500 animate-pulse"></span>
+<p class="text-sm font-semibold">Em Andamento</p>
+</div>
+</div>
+<div class="h-8 w-px bg-primary/20"></div>
+<div class="flex flex-col flex-1">
+<span class="text-[10px] text-slate-500 uppercase font-bold tracking-tighter">Localização</span>
+<p class="text-sm font-semibold mt-0.5">Torre 2 - Apt 44</p>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6 overflow-y-auto pb-32">
+<!-- Case Timeline Section -->
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-6">Linha do Tempo</h3>
+<div class="relative space-y-8">
+<!-- Timeline Line -->
+<div class="absolute left-[19px] top-2 bottom-2 timeline-line"></div>
+<!-- Item 1: Created -->
+<div class="relative flex gap-4">
+<div class="flex flex-col items-center">
+<div class="bg-primary p-1.5 rounded-full z-10">
+<span class="material-symbols-outlined text-white text-[18px]">add</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-semibold text-sm">Protocolo criado por João Silva</p>
+<span class="text-xs text-slate-500">14:00</span>
+</div>
+<p class="text-xs text-slate-400 mt-1">Portaria Principal - Registro inicial de visita.</p>
+</div>
+</div>
+<!-- Item 2: Notification Sent -->
+<div class="relative flex gap-4">
+<div class="flex flex-col items-center">
+<div class="bg-primary/20 border border-primary/40 p-1.5 rounded-full z-10">
+<span class="material-symbols-outlined text-primary text-[18px]">notifications</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-semibold text-sm">Notificação enviada ao morador</p>
+<span class="text-xs text-slate-500">14:02</span>
+</div>
+<p class="text-xs text-slate-400 mt-1">Sistema Automático - Push enviado via App.</p>
+</div>
+</div>
+<!-- Item 3: Authorization -->
+<div class="relative flex gap-4">
+<div class="flex flex-col items-center">
+<div class="bg-emerald-500/20 border border-emerald-500/40 p-1.5 rounded-full z-10">
+<span class="material-symbols-outlined text-emerald-500 text-[18px]">check_circle</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-semibold text-sm">Acesso autorizado</p>
+<span class="text-xs text-slate-500">14:05</span>
+</div>
+<p class="text-xs text-slate-400 mt-1 italic">"Pode deixar subir, é o entregador do iFood."</p>
+<span class="inline-block mt-2 px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-500 text-[10px] font-bold uppercase">Via App Morador</span>
+</div>
+</div>
+<!-- Item 4: Delivery / Conclusion Pending -->
+<div class="relative flex gap-4">
+<div class="flex flex-col items-center">
+<div class="bg-primary/20 border border-primary/40 p-1.5 rounded-full z-10">
+<span class="material-symbols-outlined text-primary text-[18px]">package_2</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-semibold text-sm">Entrega registrada</p>
+<span class="text-xs text-slate-500">14:20</span>
+</div>
+<p class="text-xs text-slate-400 mt-1">Portaria - Encomenda deixada no locker #B12.</p>
+</div>
+</div>
+</div>
+<!-- Attachments Section -->
+<div class="mt-12">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest">Anexos &amp; Notas</h3>
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold">2 Arquivos</span>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-6">
+<div class="group relative rounded-xl overflow-hidden aspect-square bg-slate-800 border border-slate-700">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Receipt from delivery service" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvxtuBnSAWib_hD2S8y3MT-l4ZxXqTitBWFWUk9WT15CUEmrq7yn_ZpoLI9Zz2ntRnp9cKyGGxlt1O9kOwPVe21Yuyyq2JVoV0nPZphVnLdSa3xg4TQ0v1-xgGleBE5uVregQqrwHhg681dz8ELPuMUrHwfkCh3HgnPzQAiuVOh1umg960W4aOFKGw9OQlMOfBdJFl2t-cqiRNPJDwT-J4Y-ckhjDhVZaGZFlWQAiKR8uQ6wBnB4-5FgaO31CLXjDq8cMTSmm78FA')"></div>
+<div class="absolute bottom-0 inset-x-0 p-2 bg-gradient-to-t from-black/80 to-transparent">
+<p class="text-[10px] font-medium text-white truncate">comprovante_entrega.jpg</p>
+</div>
+</div>
+<div class="group relative rounded-xl overflow-hidden aspect-square bg-slate-800 border border-slate-700">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Photo of visitor identification card" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjSrXxDt9CDL66a0re-RR6nr0ljSED0mOoRJJgNWqZZEcE7Q8jytV_sZ5gM9aeT85tHlILn-hSFPQ9dv2B-HsBVEqfMQyQ8dKmV9uyoawMFAu2hIzO9eVQELqpyEw_wbNTqfjy01tOrGuOZfN2UQuAEWSz8Li8Esd620FmbtDxEj6jQd3ekfAm9yIruZ8XIH6uHUwkoXfwcNaSQYoDvwBNN0vaVSZELakvyGmBwcWu4ZS4aVLfsxiOMjyKN6iwaLE3jMy94k6aQ9w')"></div>
+<div class="absolute bottom-0 inset-x-0 p-2 bg-gradient-to-t from-black/80 to-transparent">
+<p class="text-[10px] font-medium text-white truncate">documento_visitante.png</p>
+</div>
+</div>
+</div>
+<!-- Notes Section -->
+<div class="bg-slate-800/50 border border-slate-700 p-4 rounded-xl">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-slate-400 text-sm">sticky_note_2</span>
+<span class="text-xs font-bold text-slate-300">Nota Interna</span>
+</div>
+<p class="text-sm text-slate-400 leading-relaxed">
+                    Morador solicitou que o entregador subisse apenas até o hall social do bloco.
+                </p>
+</div>
+</div>
+</main>
+<!-- Fixed Action Footer -->
+<div class="fixed bottom-0 inset-x-0 p-4 bg-background-dark/90 backdrop-blur-xl border-t border-primary/10">
+<div class="max-w-md mx-auto grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl border border-primary/30 text-primary font-bold text-sm hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_comment</span>
+                Nota
+            </button>
+<button class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:brightness-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+                Encerrar
+            </button>
+</div>
+<!-- iOS Safe Area Spacer -->
+<div class="h-4"></div>
+</div>
+<!-- Bottom Navigation Bar (Context Component) -->
+<nav class="fixed bottom-0 hidden">
+<!-- Kept hidden to focus on the Detail Screen as per instructions, but component logic included in Footer -->
+</nav>
+<script src="/stitch/nav.js"></script>
+</body></html>

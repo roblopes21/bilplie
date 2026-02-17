@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hub de Acessos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex justify-center">
+<!-- Mobile Container (Phone Form Factor) -->
+<div class="relative w-full max-w-[430px] min-h-screen flex flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- Status Bar Spacer (iOS Style) -->
+<div class="h-12 w-full"></div>
+<!-- Top Header -->
+<header class="px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center overflow-hidden">
+<img alt="User profile picture" class="w-full h-full object-cover" data-alt="User profile picture showing a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClasACEp-t_03_h4Iy-hr68NgRdPB1Gi-tEAa1JNdBRIefvaNGCuu3Iyuqn_-o7hDDp4f71I81SbbY9bX65QSlg5F6mqLus4iGhpLf-Q5nJEmAmYfznnG2V6bsOnclC0x-9h2wrIs87txO_7PkkqfLiNEzMgzRAxsLhyECaqaofFkA_7jk6MT8Y-ks8zRYgY5jLCtXZS5FMloGGkC4qEjZ30mI9E0IzAZGQ3kO--sqVyeHivteYhXoEcaQwB8_bWqUH9HtrHzd7Dk"/>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Bem-vindo,</p>
+<h1 class="text-lg font-bold leading-none">Ricardo Silva</h1>
+</div>
+</div>
+<button class="relative p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-background-light dark:border-background-dark"></span>
+</button>
+</header>
+<!-- Screen Title -->
+<div class="px-6 pt-6 pb-2">
+<h2 class="text-3xl font-bold tracking-tight">Hub de Acessos</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-1">Gerencie entradas e convites rapidamente.</p>
+</div>
+<!-- Quick Stats / Status Bar -->
+<div class="px-6 py-4">
+<div class="bg-primary/10 border border-primary/20 rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<span class="text-sm font-medium">12 visitas esperadas hoje</span>
+</div>
+<span class="material-symbols-outlined text-primary text-sm">chevron_right</span>
+</div>
+</div>
+<!-- Tactical Action Cards -->
+<main class="flex-1 px-6 py-2 space-y-4 overflow-y-auto pb-24">
+<!-- Card 1: Liberar Visitante -->
+<button class="w-full text-left flex items-stretch gap-4 rounded-xl bg-white dark:bg-[#1c2027] p-5 shadow-sm border border-slate-200 dark:border-slate-800 group active:scale-[0.98] transition-all">
+<div class="flex flex-col flex-1 gap-2">
+<div class="size-12 rounded-lg bg-blue-500/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary text-3xl">person_add</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">Liberar Visitante</h3>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400 mt-1">Entrada única para amigos e familiares de forma rápida.</p>
+</div>
+<div class="mt-2 inline-flex items-center text-primary text-sm font-semibold">
+                        Acessar <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</div>
+</div>
+<div class="w-24 rounded-lg bg-slate-100 dark:bg-slate-800 overflow-hidden shrink-0">
+<img alt="Person entering a building" class="w-full h-full object-cover opacity-80 dark:opacity-60" data-alt="Modern building entrance with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkWaeOiPncpa6pyRbyHa5BmdkEAvH2QJw75_IiLmRiHZSgrwiOozO2-S1WSvet7o_abdr6ydEp8cLnG_XmyJvM_1xDHkKybnbqsnQyQAR5CTt2MNhohy6obhyEa8T1dxRDfiY4mue7R-x8fmkjyXh4fM8qzUalRMU_nhyMftrD6S0O8gHiwftBZG9n3uEYQtD3bKznG7Xs6jZltQeSTeqCoZSsBlMPXLGW6DV9Rn-cCSXQ_NsXNotaRHhONKPTXT5N8XvqLuPtPec"/>
+</div>
+</button>
+<!-- Card 2: Liberar Prestador -->
+<button class="w-full text-left flex items-stretch gap-4 rounded-xl bg-white dark:bg-[#1c2027] p-5 shadow-sm border border-slate-200 dark:border-slate-800 group active:scale-[0.98] transition-all">
+<div class="flex flex-col flex-1 gap-2">
+<div class="size-12 rounded-lg bg-orange-500/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-orange-500 text-3xl">construction</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">Liberar Prestador</h3>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400 mt-1">Manutenção, entregas e serviços gerais agendados.</p>
+</div>
+<div class="mt-2 inline-flex items-center text-primary text-sm font-semibold">
+                        Acessar <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</div>
+</div>
+<div class="w-24 rounded-lg bg-slate-100 dark:bg-slate-800 overflow-hidden shrink-0">
+<img alt="Maintenance worker tools" class="w-full h-full object-cover opacity-80 dark:opacity-60" data-alt="Technician toolkit with modern instruments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCErsehwqsCgnLqilr6AiHHDA1V0fHm0OWo_AXhfOM7nzA8agyonwCrHfGbnQNOpwrV48A2E-8PeiXzMPa4eDb0xoEOCz01A-tzLSeoPh5JYGhpPGB-pJZYzaU4GKOcgIJBK-UhNluJyTzxk3yGeSaCCJ2XCvmgmHFwCRbbgLhCM_RTO3klo0i7sX0oKRdnSpPfun8tKQ5SZ_wGrJV8xjSO1mIpZNglkxs2tx_I_rY26piiBiGYyB8_jPNHvA6FSc3J3YJ49ebNOys"/>
+</div>
+</button>
+<!-- Card 3: Festas & Eventos -->
+<button class="w-full text-left flex items-stretch gap-4 rounded-xl bg-white dark:bg-[#1c2027] p-5 shadow-sm border border-slate-200 dark:border-slate-800 group active:scale-[0.98] transition-all">
+<div class="flex flex-col flex-1 gap-2">
+<div class="size-12 rounded-lg bg-purple-500/10 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-purple-500 text-3xl">celebration</span>
+</div>
+<div class="relative">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white leading-tight flex items-center gap-2">
+                            Festas &amp; Lista 
+                            <span class="flex size-2 rounded-full bg-green-500 animate-pulse"></span>
+</h3>
+<p class="text-sm font-normal text-slate-500 dark:text-slate-400 mt-1">Gerencie listas para eventos e áreas comuns do condomínio.</p>
+</div>
+<div class="mt-2 inline-flex items-center text-primary text-sm font-semibold">
+                        Acessar <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</div>
+</div>
+<div class="w-24 rounded-lg bg-slate-100 dark:bg-slate-800 overflow-hidden shrink-0">
+<img alt="Event party setting" class="w-full h-full object-cover opacity-80 dark:opacity-60" data-alt="Festive banquet table with elegant decoration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtuLsHtIlIDyFP6VXssVdmGKmKaKYgybASCUC1KE0KJ79cG6uV1jbMpyrapFUh0cUGz1Wgivt4bFTFsb8WvcWdi8OLDs8a300t7JymqnNkAfYk_tVOR-Db5-YOW7g46-pYwkEVrE_4ct3kv8P1-YGiZNwvpYCHh3ONlqEJzH5GZIkTRptKHd4droLgfwNNGYC8xms535F2T9fznSObKOGjq29UfjFs-cgztmb08HLJ8v1YsjPPsbY3plppn4lyiOuB75GNBClAq0Y"/>
+</div>
+</button>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<nav class="absolute bottom-0 left-0 right-0 ios-blur bg-white/80 dark:bg-[#1c2027]/90 border-t border-slate-200 dark:border-[#282f39] px-6 pb-8 pt-2">
+<div class="flex items-center justify-between">
+<a class="flex flex-col items-center gap-1 flex-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl font-variation-fill">grid_view</span>
+<span class="text-[10px] font-bold">Hub</span>
+</a>
+<a class="flex flex-col items-center gap-1 flex-1 text-slate-400 dark:text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined text-2xl">history</span>
+<span class="text-[10px] font-medium">Histórico</span>
+</a>
+<a class="flex flex-col items-center gap-1 flex-1 text-slate-400 dark:text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined text-2xl">package_2</span>
+<span class="text-[10px] font-medium">Encomendas</span>
+</a>
+<a class="flex flex-col items-center gap-1 flex-1 text-slate-400 dark:text-[#9da8b9]" href="#">
+<span class="material-symbols-outlined text-2xl">account_circle</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</div>
+</nav>
+<!-- Home Indicator (iOS) -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full opacity-50"></div>
+</div>
+</body></html>

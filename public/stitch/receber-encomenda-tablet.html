@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Receber Encomenda - Tablet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                        "surface-dark": "#1c242f",
+                        "border-dark": "#2d3846"
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            background-color: rgba(19, 109, 236, 0.15);
+            color: #136dec;
+            border-right: 3px solid #136dec;
+        }
+        /* Custom scrollbar for dark mode */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101822;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d3846;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-hidden">
+<div class="flex h-screen w-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-20 lg:w-64 bg-white dark:bg-surface-dark border-r border-slate-200 dark:border-border-dark flex flex-col shrink-0 transition-all duration-300">
+<div class="p-6 mb-4 flex items-center gap-3">
+<div class="bg-primary rounded-lg p-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-2xl">apartment</span>
+</div>
+<span class="font-bold text-xl tracking-tight hidden lg:block">CondoConnect</span>
+</div>
+<nav class="flex-1 px-3 space-y-2">
+<a data-nav="dashboard" class="flex items-center gap-4 px-3 py-3 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium hidden lg:block">Dashboard</span>
+</a>
+<a data-nav="lista-encomendas" class="flex items-center gap-4 px-3 py-3 rounded-lg active-nav text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">package_2</span>
+<span class="font-bold hidden lg:block">Encomendas</span>
+</a>
+<a data-nav="lista-convidados" class="flex items-center gap-4 px-3 py-3 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-medium hidden lg:block">Visitantes</span>
+</a>
+<a class="flex items-center gap-4 px-3 py-3 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium hidden lg:block">Configurações</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-200 dark:border-border-dark">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JD</div>
+<div class="hidden lg:block">
+<p class="text-sm font-bold truncate">João Duarte</p>
+<p class="text-xs text-slate-500 truncate">Portaria A</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full bg-slate-50 dark:bg-background-dark">
+<!-- Header -->
+<header class="h-16 flex items-center justify-between px-8 bg-white dark:bg-surface-dark border-b border-slate-200 dark:border-border-dark">
+<div class="flex items-center gap-4">
+<button type="button" data-nav="dashboard" class="text-slate-500">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold">Receber Nova Encomenda</h1>
+</div>
+<div class="flex items-center gap-4 text-slate-500">
+<p class="text-sm font-medium">12:45 PM • 24 Out 2023</p>
+</div>
+</header>
+<!-- Grid Layout -->
+<div class="flex-1 overflow-y-auto p-6 lg:p-8">
+<div class="max-w-6xl mx-auto grid grid-cols-12 gap-8">
+<!-- Left Column: Destination and Evidence -->
+<div class="col-span-12 lg:col-span-5 space-y-6">
+<!-- Destino Card -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+                                Destino
+                            </h2>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Bloco</label>
+<input class="w-full bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-border-dark rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Ex: B" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Apartamento</label>
+<input class="w-full bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-border-dark rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Ex: 102" type="number"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Destinatário</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-border-dark rounded-lg pl-10 pr-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Buscar morador..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Comprovação Visual -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">photo_camera</span>
+                                Comprovação Visual
+                            </h2>
+<div id="photo-area" class="relative aspect-video rounded-lg overflow-hidden bg-slate-200 dark:bg-background-dark flex items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700">
+<div class="photo-placeholder flex flex-col items-center gap-2 text-slate-500">
+<span class="material-symbols-outlined text-4xl">add_a_photo</span>
+<p class="text-sm">Capture a foto da etiqueta</p>
+</div>
+<div class="photo-image absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-300" data-alt="Camera viewport preview showing a package label" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYukl8OWkkvONos0m-1Q1repKQ62kR1xJDg7V6vVavRj6PRcM5OlYx5M4BassPMwO4W6JYy5eSkRZqQwAK6g07N8iRN20byIYY7EABVSRKANGAciHajNi-2GCsuJ6BabCSdVmQ7fnvtI0PZZVwYIeA-ZLmyXv1ZM5soDE8K7wRPQH8QFFeIHijV2TfSW-vY0LorMw0ztlIklepZF1pVlDdgM-jU9eCZMqDW8-yEFuyANE9H8UPbL0hwsWDIRfikoVXnwMt6VOT-V0')"></div>
+<div class="photo-badge pointer-events-none hidden absolute top-3 left-3 bg-emerald-600 text-white text-xs font-bold px-2 py-1 rounded-full shadow">
+Foto capturada
+</div>
+<button id="take-photo" class="absolute bottom-4 right-4 bg-primary text-white px-5 py-2.5 rounded-lg font-bold shadow-lg flex items-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-xl">camera</span>
+                                    Tirar Foto
+                                </button>
+</div>
+</section>
+</div>
+<!-- Right Column: Delivery Details -->
+<div class="col-span-12 lg:col-span-7 space-y-6">
+<!-- Empresa Grid -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">local_shipping</span>
+                                Transportadora
+                            </h2>
+<div class="grid grid-cols-3 sm:grid-cols-4 gap-3">
+<button data-carrier="correios" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-primary bg-primary/5 text-primary transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">mail</span>
+<span class="text-xs font-bold">Correios</span>
+</button>
+<button data-carrier="mercado-livre" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover-border-slate-600 transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">shopping_cart</span>
+<span class="text-xs font-bold">Mercado Livre</span>
+</button>
+<button data-carrier="amazon" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">bolt</span>
+<span class="text-xs font-bold">Amazon</span>
+</button>
+<button data-carrier="shoppee" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">shopping_bag</span>
+<span class="text-xs font-bold">Shopee</span>
+</button>
+<button data-carrier="farmacia" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">local_pharmacy</span>
+<span class="text-xs font-bold">Farmácia</span>
+</button>
+<button data-carrier="ifood" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-3xl mb-1">restaurant</span>
+<span class="text-xs font-bold">iFood</span>
+</button>
+<button data-carrier="outros" class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-transparent bg-slate-50 dark:bg-background-dark hover:border-slate-300 dark:hover:border-slate-600 transition-all text-slate-400">
+<span class="material-symbols-outlined text-3xl mb-1">more_horiz</span>
+<span class="text-xs font-bold">Outros</span>
+</button>
+</div>
+</section>
+<!-- Type and Storage -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Type -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">category</span>
+                                    Tipo
+                                </h2>
+<div class="flex flex-wrap gap-2">
+<button data-type="caixa" class="px-4 py-2.5 rounded-full bg-primary text-white text-sm font-bold border border-primary">Caixa</button>
+<button data-type="envelope" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Envelope</button>
+<button data-type="perecivel" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Perecível</button>
+<button data-type="fragil" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Frágil</button>
+</div>
+</section>
+<!-- Storage -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">inventory</span>
+                                    Armazenamento
+                                </h2>
+<div class="flex flex-wrap gap-2">
+<button data-storage="prateleira-a" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Prateleira A</button>
+<button data-storage="geladeira" class="px-4 py-2.5 rounded-full bg-primary/10 text-primary text-sm font-bold border border-primary/50">Geladeira</button>
+<button data-storage="armario-p" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Armário P</button>
+<button data-storage="chao" class="px-4 py-2.5 rounded-full bg-slate-50 dark:bg-background-dark text-slate-500 text-sm font-bold border border-slate-200 dark:border-border-dark hover:border-primary transition-colors">Chão</button>
+</div>
+</section>
+</div>
+<!-- Observations -->
+<section class="bg-white dark:bg-surface-dark rounded-xl p-6 shadow-sm border border-slate-100 dark:border-border-dark">
+<h2 class="text-base font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">notes</span>
+                                Observações
+                            </h2>
+<textarea class="w-full bg-slate-50 dark:bg-background-dark border border-slate-200 dark:border-border-dark rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Informações adicionais..." rows="2"></textarea>
+</section>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<footer class="h-20 flex items-center justify-end gap-4 px-8 bg-white dark:bg-surface-dark border-t border-slate-200 dark:border-border-dark">
+<button type="button" data-nav="dashboard" class="px-8 py-3 rounded-lg font-bold text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    Cancelar
+                </button>
+<button type="button" data-nav="lista-encomendas" class="px-10 py-3 rounded-lg font-bold bg-primary text-white shadow-lg shadow-primary/25 hover:brightness-110 active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">check_circle</span>
+                    Confirmar Recebimento
+                </button>
+</footer>
+</main>
+</div>
+<script>
+  (function () {
+    var carrierButtons = document.querySelectorAll("[data-carrier]");
+    carrierButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        carrierButtons.forEach(function (b) {
+          b.classList.remove("border-primary", "bg-primary/5", "text-primary");
+          b.classList.add("border-transparent", "bg-slate-50", "dark:bg-background-dark");
+        });
+        btn.classList.remove("border-transparent", "bg-slate-50", "dark:bg-background-dark");
+        btn.classList.add("border-primary", "bg-primary/5", "text-primary");
+      });
+    });
+
+    var typeButtons = document.querySelectorAll("[data-type]");
+    typeButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        typeButtons.forEach(function (b) {
+          b.classList.remove("bg-primary", "text-white", "border-primary");
+          b.classList.add("bg-slate-50", "dark:bg-background-dark", "text-slate-500", "border-slate-200", "dark:border-border-dark");
+        });
+        btn.classList.remove("bg-slate-50", "dark:bg-background-dark", "text-slate-500", "border-slate-200", "dark:border-border-dark");
+        btn.classList.add("bg-primary", "text-white", "border-primary");
+      });
+    });
+
+    var storageButtons = document.querySelectorAll("[data-storage]");
+    storageButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        storageButtons.forEach(function (b) {
+          b.classList.remove("bg-primary/10", "text-primary", "border-primary/50");
+          b.classList.add("bg-slate-50", "dark:bg-background-dark", "text-slate-500", "border-slate-200", "dark:border-border-dark");
+        });
+        btn.classList.remove("bg-slate-50", "dark:bg-background-dark", "text-slate-500", "border-slate-200", "dark:border-border-dark");
+        btn.classList.add("bg-primary/10", "text-primary", "border-primary/50");
+      });
+    });
+
+    var takePhotoBtn = document.getElementById("take-photo");
+    var photoArea = document.getElementById("photo-area");
+    if (takePhotoBtn && photoArea) {
+      var placeholder = photoArea.querySelector(".photo-placeholder");
+      var image = photoArea.querySelector(".photo-image");
+      var badge = photoArea.querySelector(".photo-badge");
+      takePhotoBtn.addEventListener("click", function () {
+        if (placeholder) placeholder.style.display = "none";
+        if (image) image.style.opacity = "1";
+        if (badge) badge.classList.remove("hidden");
+      });
+    }
+  })();
+</script>
+<script src="/stitch/nav.js"></script>
+</body></html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lista de Encomendas - Concierge Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header / Navigation Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-4 h-16">
+<button type="button" data-nav="dashboard" class="flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Lista de Encomendas</h1>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-2xl">add_box</span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+</div>
+<input class="block w-full pl-10 pr-4 py-3 bg-slate-100 dark:bg-slate-800 border-none rounded-xl focus:ring-2 focus:ring-primary text-sm placeholder:text-slate-500 dark:placeholder:text-slate-400" placeholder="Buscar por unidade ou código" type="text"/>
+</div>
+</div>
+<!-- Filters: Period -->
+<div class="px-4 py-2">
+<p class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2 px-1">Período</p>
+<div class="flex gap-2 overflow-x-auto hide-scrollbar">
+<button class="px-5 py-2 rounded-full bg-primary text-white text-xs font-semibold whitespace-nowrap">Hoje</button>
+<button class="px-5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold whitespace-nowrap hover:bg-slate-200 dark:hover:bg-slate-700">7 dias</button>
+<button class="px-5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold whitespace-nowrap hover:bg-slate-200 dark:hover:bg-slate-700">Todas</button>
+</div>
+</div>
+<!-- Filters: Status -->
+<div class="px-4 py-2 mb-4">
+<p class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2 px-1">Status</p>
+<div class="flex gap-2 overflow-x-auto hide-scrollbar">
+<button class="px-5 py-2 rounded-full bg-primary/20 text-primary border border-primary/30 text-xs font-semibold whitespace-nowrap">Aguardando</button>
+<button class="px-5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold whitespace-nowrap hover:bg-slate-200 dark:hover:bg-slate-700">Retirada</button>
+<button class="px-5 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold whitespace-nowrap hover:bg-slate-200 dark:hover:bg-slate-700">Disputa</button>
+</div>
+</div>
+<!-- Package List Items -->
+<div class="space-y-3 px-4">
+<!-- Item 1 -->
+<div data-nav="confirmar-retirada" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div class="flex gap-3 items-center">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">package_2</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-none mb-1">Unidade 402-A</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">Amazon • Caixa Grande</p>
+</div>
+</div>
+<span class="px-2 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-[10px] font-bold rounded uppercase tracking-wide">Aguardando</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">Hoje, 09:15</span>
+</div>
+<button class="bg-primary text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-primary/90 transition-colors">Confirmar retirada</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div data-nav="confirmar-retirada" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div class="flex gap-3 items-center">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">mail</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-none mb-1">Unidade 105</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">Mercado Livre • Envelope</p>
+</div>
+</div>
+<span class="px-2 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-[10px] font-bold rounded uppercase tracking-wide">Aguardando</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">Hoje, 10:42</span>
+</div>
+<button class="bg-primary text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-primary/90 transition-colors">Confirmar retirada</button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm opacity-80">
+<div class="flex justify-between items-start mb-3">
+<div class="flex gap-3 items-center">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-3xl">inventory_2</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-none mb-1">Unidade 221-C</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">iFood • Entrega</p>
+</div>
+</div>
+<span class="px-2 py-1 bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-[10px] font-bold rounded uppercase tracking-wide">Retirada</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span class="text-xs font-medium">Retirado às 11:05</span>
+</div>
+<button class="border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 px-4 py-2 rounded-lg text-xs font-bold cursor-not-allowed">Detalhes</button>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-3">
+<div class="flex gap-3 items-center">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">shopping_bag</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-none mb-1">Unidade 304</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">FedEx • Pacote Médio</p>
+</div>
+</div>
+<span class="px-2 py-1 bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 text-[10px] font-bold rounded uppercase tracking-wide">Disputa</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-1 text-red-500">
+<span class="material-symbols-outlined text-sm">report</span>
+<span class="text-xs font-medium">Unidade incorreta</span>
+</div>
+<button class="bg-slate-800 dark:bg-slate-700 text-white px-4 py-2 rounded-lg text-xs font-bold hover:bg-slate-700 transition-colors">Resolver</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 inset-x-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-2 pb-6 pt-2">
+<div class="flex justify-around items-center">
+<a data-nav="dashboard" class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">package_2</span>
+<span class="text-[10px] font-bold">Encomendas</span>
+</a>
+<a data-nav="lista-convidados" class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-medium">Visitantes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</div>
+</nav>
+<script src="/stitch/nav.js"></script>
+</body></html>
